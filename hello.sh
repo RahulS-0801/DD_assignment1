@@ -1,1 +1,1 @@
-Hello Raspi
+Hello Raspberry Pi!
